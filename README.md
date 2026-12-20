@@ -25,4 +25,4 @@ https://qsolkcb.github.io/LCOS/
 python3 -m http.server 8000
 ```
 
-**This repository and website are satire.**
+**This repository and website are satire made by Trent Slade / https://qsol-imc.com**
